@@ -6,7 +6,7 @@ Personal academic website of **SINNA Wend-Kuni Hyacinthe**, Environmental and De
 
 The site is hosted on **GitHub Pages**:
 
-👉 https://wendkunihyacinthesinna-cmd.github.io/
+👉 https://wendkunihyacinthesinna-cmd.github.io/cv.html?v=6
 
 ## 🔬 Research interests
 
