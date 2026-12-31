@@ -10,7 +10,7 @@ The site is hosted on **GitHub Pages**:
 
 ## 🔬 Research interests
 
-Biodiversity and conflict, climate change, agricultural production, and health in developing countries.
+Data Analysis, Development Economics, Environmental Economics, Applied Econometrics .
 
 ## 📁 Project structure
 
