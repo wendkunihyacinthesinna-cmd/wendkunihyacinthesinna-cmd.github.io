@@ -6,8 +6,7 @@ Personal academic website of **SINNA Wend-Kuni Hyacinthe**, Environmental and De
 
 The site is hosted on **GitHub Pages**:
 
-👉 https://wendkunihyacinthesinna-cmd.github.io/cv.html?v=6
-
+👉 https://wendkunihyacinthesinna-cmd.github.io/
 ## 🔬 Research interests
 
 Data Analysis, Development Economics, Environmental Economics, Applied Econometrics .
